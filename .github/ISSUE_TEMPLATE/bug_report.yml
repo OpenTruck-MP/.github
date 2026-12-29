@@ -1,0 +1,31 @@
+name: Bug report
+description: Something crashed or doesn't work
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing, and what went wrong.
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game version
+      description: Look for "game build" in opentruck.log. For a server or website bug, write "none".
+      placeholder: ATS 1.62.3.2
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: Build id
+      description: In the client log it's after "init (build", in the server log after "opentruck server". For a website bug, write "none".
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: "Client: %LOCALAPPDATA%\\opentruck\\opentruck.log. Server: what it printed. Check it for names or addresses you don't want public."
+      render: text
